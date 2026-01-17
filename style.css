@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+  font-family: arial ;
+  background: #0024A6;
+  text-align: center;
+}
+
+.section {
+  background: white;
+  margin: 30px auto;
+  padding: 40px;
+  width: 40%;
+  border-radius: 10px;
+}
+#custom-id{
+  background: #7CD8FC;
+  padding: 20px 40px;
+  text-decoration: none;
+  color: black;
+  font: bold 24px sans-serif;
+  border: 2px double black;
+  box-shadow: 3px 7px 5px 5px rgba(0, 0, 0, 0.4);
+border-radius: 20px ;
+  transition:0.2s
+}
+#custom-id:hover{
+  background: #486EF7;
+  padding: 22px 44px;
+}
+#custom-id:active{
+  background: #353545;
+    color: white;
+}
+@media (max-width: 768px)
